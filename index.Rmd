@@ -1,6 +1,6 @@
 ---
-title: "人事興信録データのご利用について"
-subtitle: "Terms of Use for the Jinji-Koshin-Roku Data"
+title: "XXデータのご利用について"
+subtitle: "Terms of Use for the XX Data"
 output:
   html_document:
     toc: true
@@ -13,6 +13,6 @@ output:
 
 ***Please scroll down for the English version of the Terms of Use.***
 
-# **人事興信録データのご利用について**
+# **XXデータのご利用について**
  
  under construction
