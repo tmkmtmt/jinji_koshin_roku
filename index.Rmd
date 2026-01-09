@@ -1,0 +1,84 @@
+---
+title: "人事興信録データのご利用について"
+subtitle: "Terms of Use for the Jinji-Koshin-Roku Data"
+output:
+  html_document:
+    toc: true
+    theme: cosmo
+    self_contained: true
+---
+
+---
+
+***Please scroll down for the English version of the Terms of Use.***
+
+# **人事興信録データのご利用について**
+
+## 人事興信録データについて
+本サイトに掲載している人事興信録データは、日本学術振興会科学研究費助成事業（科研費プロジェクト番号：16H01998、21H04391）および名古屋大学法情報研究センターの助成を受け、増田知子、岡崎哲二、佐野智也、松本朋子により作成されたデータの一部を、一般向けに公開しているものです。
+
+## 禁止事項
+本サイトおよび掲載データについて、ウェブスクレイピングその他これに類する手段による無断での大量取得を禁止します。
+
+また、本サイトの利用に際し、著作者または第三者に不利益もしくは損害を与える行為、名誉または信用の毀損、プライバシーの侵害等のおそれのある行為を禁止します。加えて、法令または条例に違反する行為、もしくはそのおそれのある行為、その他共著者が不適切と判断する一切の行為を禁止します。
+
+## 免責事項
+本サイトに掲載する情報については、正確性の確保に細心の注意を払っておりますが、掲載内容に誤りがあった場合においても、著作者は一切の責任を負いません。
+
+本サイトの利用は、利用者ご自身の責任において行われるものとし、本サイトおよび本サイトからリンクされている外部サイトの利用により生じたいかなるトラブル、損失または損害についても、著作者は一切の責任を負いません。なお、本サイトに掲載されている情報は、予告なく変更される場合がありますので、あらかじめご了承ください。
+
+## 本サイト掲載データの利用について
+本サイトに掲載されているデータの二次利用は、現時点では認められていません。ただし、今後、学術研究目的に限り、段階的に事前許可制によるデータ提供を行う予定です。
+
+データ提供に関する最新情報は、本ページにて随時更新いたします。利用を希望される場合は、必ず事前に申請を行い、許可を得てください。
+
+お問い合わせは、以下の連絡先まで電子メールにてお願いいたします。  
+代表連絡先：東京理科大学　松本朋子  
+tomoko.matsumoto[at]rs.tus.ac.jp（[at]を＠に置き換えてください）
+
+### 事前申請により利用可能なデータ一覧
+現時点では、利用可能なデータはありません。
+
+## アクセス解析について
+本サイトでは、利用状況の把握およびサービス向上を目的として、[Google Analytics](https://developers.google.com/analytics/?hl=ja) を使用しています。  
+Google Analyticsは、クッキー（Cookie）を利用して利用者情報を収集します。  
+詳細については、[Google Analytics 利用規約](https://www.google.com/analytics/terms/jp.html)をご確認ください。
+
+---
+
+# **Terms of Use for the Jinji-Koshin-Roku Data**
+
+## About the Jinji-Koshin-Roku (Who’s Who Records) Data
+The Jinji-Koshin-Roku (Who’s Who Records) data made available on this website constitute a portion of datasets created by Tomoko Masuda, Tetsuji Okazaki, Tomoya Sano, and Tomoko Matsumoto. The creation of these datasets was supported by the Japan Society for the Promotion of Science (JSPS KAKENHI Grant Numbers 16H01998 and 21H04391) and the Center for Law and Informatics at Nagoya University. Part of the data is hereby made publicly accessible.
+
+## Prohibited Actions
+Unauthorized mass acquisition of data from this website, including but not limited to web scraping or similar automated methods, is strictly prohibited.
+
+Users are prohibited from engaging in any actions that may cause harm or disadvantage to the authors or third parties, including infringement of reputation or credibility, violations of privacy, or other improper conduct. Actions that violate applicable laws, regulations, or ordinances, or that are otherwise deemed inappropriate by the authors, are also prohibited.
+
+## Disclaimer
+While every effort is made to ensure the accuracy of the information provided on this website, the authors assume no responsibility or liability for any errors or omissions.
+
+Use of this website is at the sole responsibility of the user. The authors shall not be liable for any trouble, loss, or damage arising from the use of this website or any external websites linked herein. The content of this website is subject to change without prior notice.
+
+## Use of Data on This Website
+At present, secondary use of the data published on this website is not permitted. However, in the future, the data may be provided in stages for academic research purposes only, under a prior permission system.
+
+Updated information regarding data availability will be posted on this page. Users wishing to use the data must submit a request in advance and obtain permission prior to use.
+
+For inquiries, please contact:  
+Tomoko Matsumoto, Tokyo University of Science  
+tomoko.matsumoto[at]rs.tus.ac.jp (replace [at] with @)
+
+### Data Available Under Prior Permission
+Currently, no data are available.
+
+## Analytics
+This website uses [Google Analytics](https://developers.google.com/analytics/?hl=ja) to analyze site usage and improve services.  
+Google Analytics collects user information through the use of cookies.  
+For further details, please refer to the [Google Analytics Terms of Service](https://www.google.com/analytics/terms/jp.html).
+
+---
+
+# **本データを用いた出版物 / Publications Using This Data**
+TBD
