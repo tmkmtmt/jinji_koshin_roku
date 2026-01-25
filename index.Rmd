@@ -1,18 +1,196 @@
 ---
-title: "XXデータのご利用について"
-subtitle: "Terms of Use for the XX Data"
+title: "人事興信録データのご利用について"
+subtitle: "Terms of Use for the *Jinji-Koshin-Roku* Data"
 output:
   html_document:
     toc: true
-    toc_depth: '2'
-    theme: cosmo
+    toc_depth: '3'
+    number_section: false
+    theme: default
     self_contained: true
 ---
 
 ---
 
-***Please scroll down for the English version of the Terms of Use.***
+*Please scroll down for the English version of the Terms of Use.*
 
-# **XXデータのご利用について**
- 
- under construction
+# **人事興信録データのご利用について**
+
+## 人事興信録データについて
+本サイト(https://jahis.law.nagoya-u.ac.jp/who/search) に掲載している人事興信録データは、日本学術振興会科学研究費助成事業（科研費プロジェクト番号：16H01998、21H04391）および名古屋大学法情報研究センターの助成を受けた、増田知子、岡崎哲二、佐野智也、松本朋子(以下、「著作者」とします)による研究プロジェクトにおいて作成されたデータの一部を、閲覧を目的として一般向けに公開しているものです。  
+[本サイト](https://jahis.law.nagoya-u.ac.jp/who/search)における公開は、当該データの自由利用、再配布、二次利用等を許諾するものではありません。
+
+
+## 禁止事項
+[本サイト](https://jahis.law.nagoya-u.ac.jp/who/search)および掲載データについて、ウェブスクレイピングその他これに類する手段による無断での大量取得を禁止します。
+
+また、[本サイト](https://jahis.law.nagoya-u.ac.jp/who/search)の利用に際し、著作者または第三者に不利益もしくは損害を与える行為、名誉または信用を毀損するおそれのある行為、プライバシーの侵害等のおそれのある行為を禁止します。加えて、法令または条例に違反する行為、もしくはそのおそれのある行為、その他著作者が不適切と判断する一切の行為を禁止します。
+
+
+## 免責事項
+[本サイト](https://jahis.law.nagoya-u.ac.jp/who/search)に掲載する情報については、正確性の確保に細心の注意を払っておりますが、掲載内容に誤りがあった場合においても、著作者は一切の責任を負いません。
+
+[本サイト](https://jahis.law.nagoya-u.ac.jp/who/search)の利用は、利用者ご自身の責任において行われるものとし、[本サイト](https://jahis.law.nagoya-u.ac.jp/who/search)および[本サイト](https://jahis.law.nagoya-u.ac.jp/who/search)からリンクされている外部サイトの利用により生じたいかなるトラブル、損失または損害についても、著作者は一切の責任を負いません。なお、[本サイト](https://jahis.law.nagoya-u.ac.jp/who/search)に掲載されている情報は、予告なく変更される場合がありますので、あらかじめご了承ください。
+
+## データの利用について
+[本サイト](https://jahis.law.nagoya-u.ac.jp/who/search)に掲載された人事興信録データの二次利用、再配布、転載、改変、機械学習への利用その他これに類する行為は、現時点では一切認められていません。
+
+今後、学術研究目的に限り、事前申請および著作者の承認を前提として、段階的にデータ提供を行う可能性がありますが、当該提供時期、提供内容、提供条件について確約するものではありません。  
+これらは、研究上の判断、制度変更、その他の事情により、予告なく変更または中止される場合があります。
+
+データ提供に関する最新情報は、本ページにて随時更新いたします。利用を希望される場合は、必ず下記代表連絡先に事前に申請を行い、許可を得てください。
+
+お問い合わせは、以下の連絡先まで電子メールにてお願いいたします。  
+代表連絡先：東京理科大学　松本朋子  
+tomoko.matsumoto[at]rs.tus.ac.jp（[at]を＠に置き換えてください）
+
+### 事前申請により利用可能なデータ一覧
+2030年度を目途として、人事興信録第1版、第4版および第8版のデータについて、事前申請および許可を前提とした提供を検討していますが、当該提供時期および内容を保証するものではありません。
+現時点では、利用可能なデータはありません。
+
+
+### データ引用にあたっての注意事項
+利用者は、上記の手続きに基づき事前に許可を得た場合に限り本データを利用することができます。その場合、データ作成者（増田知子、岡崎哲二、佐野智也、松本朋子）を明確に表示するとともに、本データセットの内容および作成過程を解説した下記の資料論文を、当該成果物の本文中において必ず引用しなければなりません。
+
+XXX（2026）「XXX」『選挙研究』XX巻XX号、XX–XX頁.  DOI: https://
+
+また、下記「著作者による本データを用いた業績」を参照のうえ、関連する先行研究についても適切な形で引用するよう心がけてください。
+
+## アクセス解析について
+[本サイト](https://jahis.law.nagoya-u.ac.jp/who/search)では、利用状況の把握およびサービス向上を目的として、[Google Analytics](https://developers.google.com/analytics/?hl=ja) を使用しています。  
+Google Analyticsは、クッキー（Cookie）を利用して利用者情報を収集します。  
+詳細については、[Google Analytics 利用規約](https://www.google.com/analytics/terms/jp.html)をご確認ください。
+
+---
+
+# **Terms of Use for the *Jinji-Koshin-Roku* Data**
+
+## About the *Jinji-Koshin-Roku* (Who’s Who Records) Data
+The *Jinji-Koshin-Roku* data published on this website (https://jahis.law.nagoya-u.ac.jp/who/search) constitute a portion of datasets created as part of a research project conducted by Tomoko Masuda, Tetsuji Okazaki, Tomoya Sano, and Tomoko Matsumoto (hereinafter referred to as the “Authors”), with support from the Japan Society for the Promotion of Science (JSPS KAKENHI Grant Numbers 16H01998 and 21H04391) and the Center for Law and Informatics at Nagoya University.  
+The data are made publicly available solely for viewing purposes. Publication on [this website](https://jahis.law.nagoya-u.ac.jp/who/search) does not grant any permission for free use, redistribution, secondary use, or any other form of use of the data.
+
+## Prohibited Actions
+Unauthorized mass acquisition of data from [this website](https://jahis.law.nagoya-u.ac.jp/who/search), including but not limited to web scraping or similar automated methods, is strictly prohibited.
+
+In addition, users are prohibited from engaging in any actions that may cause disadvantage or damage to the Authors or third parties, including acts that may infringe upon reputation or credibility, violate privacy, or otherwise cause harm. Any actions that violate applicable laws, regulations, or ordinances, or that are deemed inappropriate by the Authors, are also prohibited.
+
+## Disclaimer
+While the Authors make every reasonable effort to ensure the accuracy of the information provided on [this website](https://jahis.law.nagoya-u.ac.jp/who/search), they assume no responsibility or liability for any errors or omissions contained therein.
+
+Use of [this website](https://jahis.law.nagoya-u.ac.jp/who/search) is undertaken at the user’s own responsibility. The Authors shall not be liable for any trouble, loss, or damage arising from the use of this website or from the use of any external websites linked from [this website](https://jahis.law.nagoya-u.ac.jp/who/search). The content published on [this website](https://jahis.law.nagoya-u.ac.jp/who/search) is subject to change or removal without prior notice.
+
+## Use of Data
+At present, any secondary use of the *Jinji-Koshin-Roku* data published on [this website](https://jahis.law.nagoya-u.ac.jp/who/search)—including, but not limited to, redistribution, reproduction, modification, republication, use for machine learning, or any similar use—is strictly prohibited.
+
+In the future, the data may be made available in stages exclusively for academic research purposes, subject to prior application and explicit approval by the Authors. However, no guarantee is made regarding the timing, scope, content, or conditions of such data provision.  
+Any plans for data provision may be modified or canceled without prior notice due to research-related decisions, institutional changes, or other circumstances.
+
+Updated information regarding data availability will be posted on this page. Users wishing to use the data must submit an application in advance to the contact listed below and obtain permission prior to any use.
+
+For inquiries, please contact:  
+Tomoko Matsumoto, Tokyo University of Science  
+tomoko.matsumoto[at]rs.tus.ac.jp (replace [at] with @)
+
+### Data Available Under Prior Permission
+The provision of data from the 1st, 4th, and 8th volumes of the *Jinji-Koshin-Roku* is currently under consideration, with fiscal year 2030 as a tentative target. This statement does not constitute a guarantee regarding the timing or availability of the data.
+Currently, no data are available.
+
+### Notes on Data Citation
+Users may use the data only with prior permission obtained through the procedures described above. In such cases, users must clearly acknowledge the data creators (Tomoko Masuda, Tetsuji Okazaki, Tomoya Sano, and Tomoko Matsumoto) and must cite the following reference article, which explains the dataset and its construction, in the main text of any resulting publication.
+
+XXX. (2026). “XXX.” *Japanese Journal of Electoral Studies*, XX(XX): XX–XX.  
+DOI: https://
+
+Users are also encouraged to consult the “Authors' Publications Using This Data” section below and to cite relevant prior studies appropriately.
+
+## Analytics
+This website uses [Google Analytics](https://developers.google.com/analytics/?hl=ja) for the purpose of analyzing usage and improving services.  
+Google Analytics collects user information through the use of cookies.  
+For further details, please refer to the [Google Analytics Terms of Service](https://www.google.com/analytics/terms/jp.html).
+
+---
+
+# **著作者による本データを用いた業績 / Authors' Publications Using This Data**
+
+## 学術論文/ Academic Papers
+増田知子. (2025) 「大正デモクラシーの挫折（三）」『名古屋大学法政論集』308: 51-82. DOI: https://doi.org/10.57461/nujlp.308.2 (査読なし)
+
+増田知子. (2025) 「大正デモクラシーの挫折（二）」『名古屋大学法政論集』307: 53-89. DOI: https://doi.org/10.57461/nujlp.307.3 (査読なし)
+
+増田知子. (2025) 「大正デモクラシーの挫折（一）」『名古屋大学法政論集』305: 123-153. DOI: https://doi.org/10.57461/nujlp.305.4 (査読なし)
+
+Tomoko Matsumoto and Tetsuji Okazaki. (2023) "Elite mobility and continuity during a regime change." *British Journal of Sociology* 72(2): 205-221. DOI: https://doi.org/10.1111/1468-4446.13000 (査読あり)
+
+佐野智也. (2021)「『人事興信録』採録者の継続性に関する研究」『名古屋大学法政論集』292: 27-42. DOI: http://doi.org/10.18999/nujlp.292.2 (査読なし)
+
+増田知子, 佐野智也. (2019)「近代日本の『人事興信録』（人事興信所）の研究（6・完）」『名古屋大学法政論集』282: 327-367. DOI: http://doi.org/10.18999/nujlp.282.12 (査読なし)
+
+増田知子, 佐野智也. (2019)「近代日本の『人事興信録』（人事興信所）の研究（5）」『名古屋大学法政論集』281: 217-252. DOI: http://doi.org/10.18999/nujlp.281.7 (査読なし)
+
+増田知子, 佐野智也. (2018)「近代日本の『人事興信録』（人事興信所）の研究（4）」『名古屋大学法政論集』280: 203-259. DOI: http://doi.org/10.18999/nujlp.280.6 (査読なし)
+
+増田知子, 佐野智也. (2018)「近代日本の『人事興信録』（人事興信所）の研究（3）」『名古屋大学法政論集』278: 181-237. DOI: http://doi.org/10.18999/nujlp.278.6 (査読なし)
+
+増田知子, 佐野智也. (2018)「近代日本の『人事興信録』（人事興信所）の研究（2）」『名古屋大学法政論集』276: 225-282. DOI: http://doi.org/10.18999/nujlp.276.7 (査読なし)
+
+増田知子, 佐野智也. (2017)「近代日本の『人事興信録』（人事興信所）の研究（1）」『名古屋大学法政論集』275: 1-43. DOI: https://doi.org/10.18999/nujlp.275.1 (査読なし)
+
+## プロシーディングス/ Proceedings
+
+増田知子, 佐野智也. 「「帝国議会会議録」・「人事興信録」・「法令データ」の連携活用について: 戦前になぜ労働組合法は成立しなかったのか？」 デジタルアーカイブ学会第9回研究大会, 東京大学, 2024年11月2日. DOI: https://doi.org/10.24506/jsda.8.s2_s103 (査読なし)
+
+佐野智也, 増田知子. 「『人事興信録』データからの親族ネットワークの可視化」 デジタルアーカイブ第4回研究大会, オンライン開催, 2020年4月26日 DOI: https://doi.org/10.24506/jsda.4.2_195 (査読なし)
+
+佐野智也, 増田知子. 「データサイエンス時代の歴史情報基盤の構築」 デジタルアーカイブ学会第3回研究大会, 京都大学, 2019年3月16日. DOI: https://doi.org/10.24506/jsda.3.2_147 (査読なし)
+
+## ディスカッションペーパー/ Discussion Papers
+Tomoko Matsumoto and Tetsuji Okazaki. (2023) "The Marriage of Politics and Economy: Elite Fusion in the Age of Modernization." https://cigs.canon/en/uploads/2024/03/23-017E_okazaki.pdf
+
+Tomoko Matsumoto and Tetsuji Okazaki. (2018) "Who Grew Rich?: Anatomy and Intergenerational Dynamics of Economic Elites under Japan’s Modernization" https://www.cirje.e.u-tokyo.ac.jp/research/dp/2018/2018cf1077.pdf
+
+
+## 学会・研究会発表 / Academic Presentation
+### 国際学会発表/International Conference
+Tomoko Matsumoto and Tetsuji Okazaki. “The Marriage of Politics and Economy: Elite Fusion in the Age of Modernization.” 120th American Political Science Association Annual Meeting, Philadelphia 8 September 2024. 
+
+Tomoko Matsumoto and Tetsuji Okazaki. “The Marriage of Politics and Economy: Elite Fusion in the Age of Modernization.” 119th American Sociological Association Annual Meeting, Montreal 11 August 2024. 
+
+Tomoko Matsumoto and Tetsuji Okazaki. “The Marriage of Politics and Economy: Elite Fusion in the Age of Modernization.” European Political Science Association 14th Annual Conference, Cologne, 5 July 2024. 
+
+Tomoko Matsumoto and Tetsuji Okazaki. “Who grew rich: Anatomy and intergenerational dynamics of economic elites under Japan’s modernization.” The 78th Annual Conference of Midwest Political Science Association, Chicago (online), 17-18 April 2021. 
+
+Tomoko Matsumoto and Tetsuji Okazaki. “Who grew rich?: determinants of intergenerational income mobility under Japan’s industrialization.” The 76th Annual Conference of the Midwest Political Science Association, Chicago, 6 April 2018. 
+
+Tomoko Matsumoto and Tetsuji Okazaki. “Mobility and Continuity of Political Elites over Phases of Regime Change: A Case of Meiji Restoration.” The Association for Asian Studies 2018 Annual Conference, Washington, DC, 22-25 March 2018. 
+
+Tomoko Matsumoto and Tetsuji Okazaki. “Mobility and continuity of political elites over phases of regime change.” The 2017 Annual Meeting of the American Political Science Association, San Francisco, 1 September 2017. 
+
+Tomoko Matsumoto and Tetsuji Okazaki. “Elite continuity and mobility over phases of democratization.” The 7th Annual General Conference of the European Political Science Association, Milan, 23 June 2017.
+
+Tomoko Matsumoto and Tetsuji Okazaki. “Change in membership and ranking of the elites over phases of regime change.” The 75th Annual Conference of the Midwest Political Science Association, Chicago, 7 April 2017. 
+
+Tomoko Matsumoto and Tetsuji Okazaki. “Change in membership and ranking of the elites over phases of democratization.” The Workshop on the Frontiers of Statistical Analysis and Formal Theory of Political Science, Gakushuin University，6 January 2017. 
+
+### 国内学会報告/Japanese Conference
+
+増田知子. 「大正デモクラシー期の労働立法と治安立法」 2025年度日本政治学会総会・研究大会, 東京大学, 2025年10月12日.
+
+佐野智也．「近代日本の歴史情報基盤の構築によるデータ駆動型研究」 2025年度日本政治学会総会・研究大会, 東京大学, 2025年10月12日.
+
+松本朋子, 岡崎哲二. 「近代化とエリートの再編: 近代日本のエリート親族ネットワークの計量分析」 2024年度日本政治学会総会・研究大会, 名古屋大学, 2024年10月6日.
+
+佐野智也. 「データサイエンスを目的とした『人事興信録』のデータベース化」 デジタル・ヒューマニティーズと研究基盤, 東京ビッグサイト, 2023年11月18日.
+
+増田知子. 「「次世代デジタルライブラリー」「NDL Ngram Viewer」と近代日本政治史研究」 第24回図書館総合展　国立国会図書館主催フォーラム「#NDL全文使ってみた～「次世代デジタルライブラリー」＆「NDL Ngram Viewer」」,オンライン開催, 2022年11月1日.
+
+増田知子, 佐野智也. 「データ駆動型研究方法論の開拓を視野に入れた『人事興信録』研究」 日本学術会議公開シンポジウム「総合知創出に向けた人文・社会科学のデジタル研究基盤構築の現在」, オンライン開催, 2022年1月22日.
+
+松本朋子，岡崎哲二.「体制転換と社会的流動性:明治期政治エリートの属性変化に関する数量分析」日本政治学会研究大会，法政大学，2017年9月24日.
+
+### 研究会報告/Talks
+
+Tomoko Matsumoto「Elite Kinship Networks DUring Democratization: Marriage of Politics and Economy (with Tetsuji Okazaki」WINPEC Research Seminar, 早稲田大学(Waseda University)，2026年1月20日.
+
+Tomoko Matsumoto「The Marriage of Politics and Economy: Elite Fusion in the Age of Modernization (岡崎哲二共著)」TCJS (UTokyo Center for Contemporary Japanese Studies) EARLY-CAREER SCHOLAR FORUM, 東京大学(The University of Tokyo, online)，2023年12月8日.
+
+Tomoko Matsumoto「Elite mobili ty and continuity during a regime change (岡崎哲二共著)」TCJS (UTokyo Center for Contemporary Japanese Studies) EARLY-CAREER SCHOLAR FORUM, 東京大学(The University of Tokyo, online)，2021年12月10日.
