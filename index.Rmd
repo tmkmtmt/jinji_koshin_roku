@@ -17,7 +17,7 @@ output:
 # **人事興信録データのご利用について**
 
 ## 人事興信録データについて
-本データベース(https://jahis.law.nagoya-u.ac.jp/who/search) に掲載している人事興信録データは、日本学術振興会科学研究費助成事業（科研費プロジェクト番号：16H01998、21H04391）および名古屋大学法情報研究センターの助成を受けた、増田知子、岡崎哲二、佐野智也、松本朋子(以下、「著作者」とします)による研究プロジェクトにおいて作成されたデータの一部を、閲覧を目的として一般向けに公開しているものです。  
+本データベース(https://jahis.law.nagoya-u.ac.jp/who/search) に掲載している人事興信録データは、日本学術振興会科学研究費助成事業（科研費プロジェクト番号：16H01998、21H04391、26K00300）および名古屋大学法情報研究センターの助成を受けた、増田知子、岡崎哲二、佐野智也、松本朋子(以下、「著作者」とします)による研究プロジェクトにおいて作成されたデータの一部を、閲覧を目的として一般向けに公開しているものです。  
 [本データベース](https://jahis.law.nagoya-u.ac.jp/who/search)における公開は、当該データの自由利用、再配布、二次利用等を許諾するものではありません。
 
 
@@ -66,7 +66,7 @@ Google Analyticsは、クッキー（Cookie）を利用して利用者情報を�
 # **Terms of Use for the *Jinji-Koshin-Roku* Data**
 
 ## About the *Jinji-Koshin-Roku* (Who’s Who Records) Data
-The *Jinji-Koshin-Roku* data published on this database (https://jahis.law.nagoya-u.ac.jp/who/search) constitute a portion of datasets created as part of a research project conducted by Tomoko Masuda, Tetsuji Okazaki, Tomoya Sano, and Tomoko Matsumoto (hereinafter referred to as the “Authors”), with support from the Japan Society for the Promotion of Science (JSPS KAKENHI Grant Numbers 16H01998 and 21H04391) and the Center for Law and Informatics at Nagoya University.  
+The *Jinji-Koshin-Roku* data published on this database (https://jahis.law.nagoya-u.ac.jp/who/search) constitute a portion of datasets created as part of a research project conducted by Tomoko Masuda, Tetsuji Okazaki, Tomoya Sano, and Tomoko Matsumoto (hereinafter referred to as the “Authors”), with support from the Japan Society for the Promotion of Science (JSPS KAKENHI Grant Numbers 16H01998, 21H04391, 26K00300) and the Center for Law and Informatics at Nagoya University.  
 The data are made publicly available solely for viewing purposes. Publication on [this database](https://jahis.law.nagoya-u.ac.jp/who/search) does not grant any permission for free use, redistribution, secondary use, or any other form of use of the data.
 
 ## Prohibited Actions
